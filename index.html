@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Player Word Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Multi-Player Word Guessing Game</h1>
+
+    <h2 id="turn">Player 1 Turn</h2>
+
+    <div id="wordDisplay"></div>
+
+    <input type="text" id="letterInput" maxlength="1" placeholder="Enter letter">
+
+    <button onclick="guessLetter()">Guess</button>
+    <button onclick="restartGame()">Restart</button>
+
+    <p id="message"></p>
+
+    <div class="scoreboard">
+        <h3>Scores</h3>
+        <p>Player 1: <span id="score1">0</span></p>
+        <p>Player 2: <span id="score2">0</span></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
